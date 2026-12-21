@@ -22,12 +22,12 @@ jobs:
           - platform: linux-aarch64
             runner: ubuntu-24.04-arm
           - platform: macos-arm64
-            runner: macos-latest
+            runner: macos-15
           - platform: macos-x86_64
-            runner: macos-latest
+            runner: macos-15
             cmake_args: -DCMAKE_OSX_ARCHITECTURES=x86_64
           - platform: ios-arm64
-            runner: macos-latest
+            runner: macos-15
             cmake_args: >-
               -DCMAKE_SYSTEM_NAME=iOS
               -DCMAKE_OSX_ARCHITECTURES=arm64
@@ -95,6 +95,8 @@ jobs:
   combine:
     name: Combine bundles
     needs: build
+    # Also run when some platforms failed or never got a runner: combine the ones that finished.
+    if: always()
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -106,6 +108,10 @@ jobs:
         with:
           pattern: mod-*
           path: dist
+
+      # A re-run would otherwise merge the previous attempt's combined bundle into the new one.
+      - name: Drop earlier combined bundle
+        run: rm -rf dist/mod-combined
 
       - name: Install symgen
         run: |
@@ -124,6 +130,7 @@ jobs:
         with:
           name: mod-combined
           path: combined/*.dusk
+          overwrite: true
           if-no-files-found: error
 
       - name: Attach to release
