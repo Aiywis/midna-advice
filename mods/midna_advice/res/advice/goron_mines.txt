@@ -1,0 +1,240 @@
+[D_MN04 * fairy_healed empty_bottle]
+Feeling better? Good. Next time, put one in that empty bottle. You'll want it when things get rough.
+
+[D_MN04 * fairy_here empty_bottle]
+A fairy! Don't just stand there, get it in a bottle before it flies off!
+
+[D_MN04 1 !sw:2 loop]
+Fire keeps shooting out of the floor... Those switches in front of it must have something to do with it.
+
+A measly human like you isn't heavy enough to push them down, though.
+---
+Ugh. Stand on one and make yourself heavy. Then shed the weight and run before the fire comes back!
+---
+There's a gate farther on. Hop on the platform in front of it and do the same thing.
+
+And do you have to sweat so much? I'm stuck in your shadow, you know.
+
+[D_MN04 3 y<-800 !flag:F_0394]
+Clear out this bunch. Somebody down here is guarding something, I bet.
+---
+Got the key? Then back up, and across those turning platforms. There was a locked door that way.
+
+[D_MN04 3 flag:F_0394 !flag:F_0454 !sw:4]
+See those big machines hanging up there? They're magnets.
+
+Can't you find a switch that gets one moving? You'd have to be heavy to work it, of course.
+
+[D_MN04 3 flag:F_0394 !flag:F_0454 !sw:62]
+The magnet's moving! Stand where it passes over you and make yourself heavy. It'll pick you right up.
+---
+Another switch, another magnet. Work it the same way and ride it to the far side. Do you need every magnet explained?
+
+[D_MN04 3 flag:F_0455 !sw:54]
+That bridge over there is tied up by a rope. You've got a bow now, don't you?
+---
+Then step on the switch up here, make yourself heavy, and let the magnet carry you off.
+
+[D_MN04 4 !sw:105]
+That handle on the floor is chained to the wall over there.
+
+Pull it as far as it'll go, and the wall should open.
+---
+Honestly... The wall slides shut once you let go, so wait until the fire dies down. Then drop it and run!
+
+[D_MN04 4 flag:F_0394 !flag:F_0454 !sw:80]
+Those two torches up high... That's where we need to get. Too bad you can't fly.
+
+Isn't there a switch around here? Step on it, and make yourself heavy.
+
+[D_MN04 4 flag:F_0394 !flag:F_0454 sw:80]
+The ceiling's magnetic now! Keep the weight on, and you'll stick right to it.
+
+Hang on until you're past those torches, then let yourself drop.
+
+[D_MN04 5 !sw:100]
+Swimming won't get you anywhere in here. What's down at the bottom?
+---
+You're still asking? Weigh yourself down and walk along the bottom. Under that gate, there's a switch.
+
+[D_MN04 5 !flag:F_0394]
+Now the ceiling pulls on you. Keep the weight on, follow it up and over, and get to that door.
+
+[D_MN04 14 !flag:F_0394]
+An old Goron, sitting all alone in here... Go talk to him. I'll bet he's got something we need.
+
+[D_MN04 14 !sw:41 !has:DUNGEON_EXIT !has:DUNGEON_BACK]
+There's a chest behind the old man. And up that ladder...
+
+Hey, did that pot just move?
+
+[D_MN04 14]
+One shard down, two to go. Don't keep me waiting!
+---
+On your way out, that wall's magnetic. Make yourself heavy and walk right up it.
+
+[D_MN04 6 !flag:F_0455 !sw:65]
+Something's glinting at the bottom of that water. Go down and get it.
+---
+Once you're back up, there's a switch on the far side. Swim under the fence to reach it.
+
+[D_MN04 6 !flag:F_0455 !sw:64]
+Walk the magnet to the end, let go, and find the next switch.
+
+Then walk off the end of the iron grating with the weight on. The magnet will catch you.
+
+[D_MN04 6]
+See that blue crystal? Hit it, and that gate opens... but not for long.
+
+Hit it and run! Can't you go any faster?
+
+[D_MN04 7 !flag:F_0454]
+Watch out for those archers. Smash the boards in the way and look around.
+---
+There's a key somewhere in here. Find it, then come back for that locked door.
+
+[D_MN04 7 flag:F_0455 !sw:38]
+That statue with the eye... It's guarding something. Shoot it right in the eye!
+
+[D_MN04 7 flag:F_0455 !sw:11]
+Make yourself heavy on that switch, and a magnet starts moving.
+
+Then jump out and put the weight back on so it catches you.
+---
+While you're hanging upside down, that rope over there makes an easy target. Shoot it, and drop down where it was.
+
+[D_MN04 9 !flag:F_0454]
+When a magnetic side of that turning platform comes around, hop on and make yourself heavy.
+---
+Let it turn you upside down. Once you're upright again, run to the next magnetic side and stick to that one.
+
+[D_MN04 9 !sw:14]
+I can hear something big through that door... Well? Go on in.
+
+[D_MN04 17 !flag:F_0454]
+Another old Goron. You know the drill. Talk to him.
+
+[D_MN04 17]
+Two shards. Just one more!
+
+Follow the magnetic path out of here and drop down at the end.
+
+[D_MN04 11 !has:BOW]
+You're not just going to walk past that chest, are you?
+
+[D_MN04 11 !flag:F_0455 !sw:8]
+That bridge is tied up out of reach. Can't you think of a use for that new bow?
+
+[D_MN04 11 !flag:F_0455]
+Those statues are waking up! Shoot them in the eye before they get you.
+
+Once they're quiet, you can drag them around.
+---
+Try moving them. I'll bet one's hiding something, and another's blocking a door.
+
+[D_MN04 16 !flag:F_0455]
+There's the last old Goron. Go on, get that shard!
+
+[D_MN04 16 loop]
+That's all three! Now we can get into the room where they've locked up their patriarch.
+---
+Those Gorons let you in here because you beat one of them at sumo...
+
+With those heavy boots on your feet. So you're a cheater now, too? Eee hee! Let's hope they never find out.
+
+[D_MN04 13 !sw:106 loop]
+Ugh, these flapping pests. Get rid of them first.
+
+Then find a way on. If there's no door, think! Not everything in your way is as sturdy as it looks.
+---
+Wait... that iron net over there. Have you tried hitting it?
+
+If it rattles, it's not exactly bolted down, is it?
+---
+If a sword makes it wobble, imagine what something a lot heavier would do. Something like, oh, all of you.
+---
+That iron net looks flimsy. Try running into it!
+
+Not walking. Running. Then roll, right into it.
+---
+...Why are you still looking at me? Roll. Into. The net.
+---
+I'm not saying it again.
+---
+...
+---
+Fine. ROLL. INTO. THE. NET.
+
+There. Happy?
+---
+Do you know how long we've been standing here? The lava's started to cool. That's how long.
+---
+I'm staring at an iron net while you ask me the same thing over and over.
+
+Is this what you do for fun in your world?
+---
+You're doing this on purpose, aren't you? Eee hee... Two can play at that game.
+---
+All right. From the top, then. Since you clearly weren't listening the first ten times.
+
+[D_MN04 13 !sw:82]
+Don't get too close to those lizards. Shoot them from the edge instead.
+---
+Over in the corner, there's a switch. Make yourself heavy on it and see what happens to the ceiling.
+
+[D_MN04 13 !sw:81]
+Walk the ceiling and look for a blue crystal tucked into a nook. Shoot it!
+---
+Then let go of the ceiling and get through that door before anything else happens.
+
+[D_MN04 12 !flag:M_031]
+That big door... Whatever happened to their patriarch, he's in there. Clear this room out first.
+---
+Break those pots. You never know what's inside, and you'll need everything you can get your hands on.
+
+[D_MN04 * flag:M_031]
+We got what we came for. Let's get out of this oven!
+
+[D_MN04 * flag:F_0455]
+We've got all three shards! Their patriarch is locked away deep in these mines.
+
+Keep heading in. That bow of yours will clear a few things out of the way.
+
+[D_MN04 * has:BOW]
+Those statues with the eyes in the room by the bow... I bet the last old Goron is behind one of them.
+
+[D_MN04 * sw:14]
+Did you take whatever was in that chest after the fight? Don't tell me you left it there.
+
+[D_MN04 * flag:F_0454]
+One more shard. The last old Goron must be past that door with all the noise behind it.
+
+[D_MN04 * flag:F_0394]
+Two more shards to go. Back the way we came, and keep an eye out for magnets.
+
+[D_MN04 *]
+Lava everywhere... and the Gorons think this place is homey?
+
+Watch your step. One slip and you're toast!
+
+[D_MN04B 51 !sw:14]
+This one's not going to listen to reason. And this floor tips!
+
+Make yourself heavy so he can't send you flying.
+---
+When he curls up, grab him and toss him off the edge into the lava.
+---
+He'll climb back out. Keep throwing him in until he stays down!
+
+[D_MN04B 51]
+He's done. Go through, and don't miss that chest on the other side.
+
+[D_MN04A 50 flag:M_031]
+That did it. That poor rock's back to his old self.
+
+[D_MN04A 50]
+That thing on his forehead is glowing with magic. Put an arrow in it!
+---
+While he's dazed, grab one of the chains on his legs. Make yourself heavy and pull him off his feet!
+---
+Once he's down, get in close and hit him right on that shiny spot.

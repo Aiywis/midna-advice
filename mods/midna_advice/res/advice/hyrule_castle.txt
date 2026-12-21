@@ -1,0 +1,333 @@
+[D_MN09 * fairy_here]
+A fairy! Bottle it if you can.
+
+Whatever's waiting at the top of this castle, we'll be glad we did.
+
+[D_MN09 8 loop]
+Look at all this! Help yourself, {PLAYER}.
+
+He won't be needing any of it.
+---
+First a sword off someone's wall, now a royal treasury. You've really moved up in the world, haven't you?
+---
+This all belongs to Zelda, you know...
+
+Then again, we're taking her castle back for her. I'd call that a fair trade.
+---
+Not that you could carry much of it anyway. Have you seen the size of that wallet of yours?
+---
+And what would you even buy with it? There's nothing left up here but Ganondorf.
+---
+...Still asking? Fine. Haul it all back to that village of yours, then.
+
+You'd have the fanciest house in that hayseed town.
+---
+A roof of solid gold. Rupees in every window. A goat in every room.
+---
+People would come from all over Hyrule just to gawk at it. You could charge admission!
+
+...And then you'd have even more Rupees.
+---
+...Which you couldn't carry. Because of the wallet.
+---
+Ganondorf is RIGHT upstairs, you know.
+
+All right. Grab what you can carry, and let's go.
+
+[D_MN09 12 sw:96 loop]
+The big door's the one we want. Whatever's behind the smaller locked one is a bonus, if you've got a key to spare.
+---
+Zant made himself at home on my throne. Now Ganondorf's doing the same with her castle.
+
+Not for much longer.
+
+[D_MN09 12 y>6000]
+Another one of those knights in armor. You know how this goes.
+
+Let him swing first, then hit him where the armor's coming loose. Once it's all gone, he's faster. Stay on guard.
+
+[D_MN09 12 sw:95]
+Those grooves on the wall... Perfect for that spinner of yours.
+
+Ride it up along the track. When spikes block the way, jump across to the next track and keep going.
+
+[D_MN09 12 sw:94]
+Across the gap, there's one thing to latch on to after another. Use both claws and swing from one to the next.
+
+And more lizards up ahead. Don't let them gang up on you.
+
+[D_MN09 12 sw:27]
+This floor doesn't look safe. Use your senses, {PLAYER}. Those soldiers...
+---
+Each one is pointing somewhere. Go the way they point, from one soldier to the next, and nowhere else.
+---
+Then up the broken stairs. A couple of lizards are waiting at the top.
+
+[D_MN09 12]
+Feels like something's crawling around in here... Look with your senses.
+
+If they're on you, shake them off with a spin attack.
+
+[D_MN09 15 sw:76]
+The door's open. Up into the tower!
+
+[D_MN09 15 has:BOSS_KEY sw:142]
+Big key, and if that chest gave us a key too, the locked door in the middle is next. Up we go!
+
+[D_MN09 15 has:BOSS_KEY]
+Got the big key! But the door in the middle wants a small one.
+
+There's a chest along the other side of the walls, with a winged knight guarding it. Worth a look.
+---
+Same as up in the sky: wait for him to raise his shield, latch on, and pull it out of his hands. Then strike!
+
+[D_MN09 15 sw:142]
+Open the chest by where he fell. Then there's that other chest, behind the gate on the far side, with guards all
+around it.
+---
+Clear out everything around that gate. Your friends down there are fighting too, so keep going.
+
+[D_MN09 15 loop]
+Out on the walls... Archers up on the towers and plenty more below. Keep moving, {PLAYER}!
+---
+There's a chest behind a gate on one side, and something with wings keeping watch on the other. Let's see what
+they're hiding.
+---
+Hey, isn't that the crowd from that bar? They came all the way up here to fight with us!
+
+Ganondorf has no idea what he's up against.
+
+[D_MN09 6 sw:112]
+That's both of them! The door out to the walls is open now.
+
+[D_MN09 6]
+Two big ones, and they're nasty. Let them come to you, then open with a spin attack.
+
+Block between hits. They hit hard.
+
+[D_MN09 5 sw:79]
+That did it! The door's open.
+
+[D_MN09 5]
+Four torches, and that painting is hanging by a rope... Shoot it down. I want to see what's behind it.
+---
+A drawing of these torches. It's showing us an order, I'd bet.
+
+And I wouldn't take my time. Those torches don't look like they stay lit for long.
+---
+Start with the torch beside the drawing, then the one diagonally across from it.
+
+Then the other torch beside the drawing, and last the one diagonally across from that. Quick!
+
+[D_MN09 4 sw:106]
+Both of them, down! The door out to the walls is open.
+---
+The other door leads back over the big hall. There's a floor switch out there. Step on it, if you're curious.
+
+[D_MN09 4]
+Two of those armored knights at once? Take them one at a time.
+
+Circle around to one of them from the side, so the other keeps out of it. Let him swing, then strike.
+
+[D_MN09 3 sw:100]
+That's it, the door's open!
+
+[D_MN09 3]
+Two lizards first! Get them both caught in a spin attack.
+
+Then those paintings. The door won't open on its own, so something in here has to do it.
+---
+Use your senses. The soldiers in here... they're all looking the same way.
+---
+One painting doesn't match the others. Shoot the rope holding it, then hit whatever's behind it.
+
+I'd leave the other paintings alone, if I were you.
+
+[D_MN09 2 sw:28]
+There are doors up on either side of this hall. Two wings, and either one should get us farther in.
+---
+That chest up high? Light the torches by the steps to raise them.
+
+For the last step, put out the torch by the oil jar with the boomerang, then climb before it's lit again. Quickly!
+
+[D_MN09 2]
+A knight in heavy armor. Don't rush him, {PLAYER}.
+
+Let him swing that thing first. While he's pulling it back, hit his side or his back.
+---
+Once his armor's off, he's quick. Keep your shield up and strike right after he swings.
+
+[D_MN09 1 sw:28]
+The way on is through the hall where we beat that knight. Up the stairs there, and into one of the wings.
+
+[D_MN09 1 sw:55]
+That door up there is where we're going. And there are no stairs up to it...
+
+Those chandeliers, though. Latch on to one!
+---
+From one chandelier, let the chain out to drop lower, then latch on to the next one. Work your way over to that
+door.
+
+[D_MN09 1]
+What a welcome, {PLAYER}! Beat every last one of them. They'll keep coming for a while.
+
+[D_MN09 9 sw:122]
+That key was worth the trip. Dig your way back out as a beast, and on to the front door!
+
+[D_MN09 9 sw:13]
+The gate's up! Get that chest.
+
+[D_MN09 9 sw:10]
+The fence is up. Those owl statues behind it... I bet that rod of yours can move them.
+---
+Bring them over to the hollows near where we came in. Then climb up and use them as stepping stones.
+
+There's a handle on a chain up there. Pull it!
+
+[D_MN09 9 sw:12]
+This rain puts out every flame in here... Light that torch by the oil jar and see what happens.
+---
+When the rain stops, run! Light both torches by the fence before it comes back.
+
+Your lantern's out of oil? Refill it from the jar.
+
+[D_MN09 9]
+A graveyard behind the castle... and the dead here don't rest. Knock them down. For the big one, try a bomb.
+---
+Read what's written on the graves. Then have a look around with your senses.
+---
+Those soldiers are all staring at the same spot. That pile of rubble...
+
+Blow it up and see what's underneath.
+
+[D_MN09 14 sw:81]
+The fence is open. Grab what's in that chest.
+---
+That wall in the back... As a beast, sniff around along the bottom of it. I bet you could dig your way under.
+
+[D_MN09 14]
+Those wooden barricades won't move for your sword. Something big and angry could charge right through them,
+though.
+
+One of those boars, maybe? Knock off its rider and take it for a ride.
+
+You've done this before, out in the desert. Same trick, different fence.
+---
+Six pinwheels and a fence that won't budge. And those leaves on the ground are hiding something.
+
+Blow the leaves away with the boomerang.
+---
+A mark on the ground, and a line running from it between the pinwheels! Remember the bridge in the forest?
+
+Lock on to the pinwheels along the line, in order, starting with the one nearest the mark. Then let the boomerang
+fly.
+
+[D_MN09 13 sw:89 loop]
+He dropped a key. Pick it up, and back to the front door!
+---
+"I follow the strongest side"... Hmph. At least he's honest about it.
+
+And this time, he picked the right side.
+
+[D_MN09 13 sw:84 loop]
+Him again! That brute with the axe just doesn't know when to quit.
+
+When he brings that axe down, it gets stuck in the ground for a moment. That's your chance!
+
+You've beaten him every time so far, {PLAYER}. One more!
+---
+When he starts spinning, back off. Wait for him to stop, then get in there before he catches his breath.
+---
+First that bridge, then the desert... and he's still standing.
+
+Persistent, I'll give him that.
+
+[D_MN09 13 sw:88]
+That fence is in the way. See the handle on the chain near it? Pull it out!
+
+[D_MN09 13 sw:226]
+They're pouring out from behind that gate! Beat every last one of them.
+
+[D_MN09 13]
+This garden runs right along the castle walls. If there's a key or another way in, it'll be out here somewhere.
+
+Keep your sword ready, {PLAYER}. It's quiet... for now.
+
+[D_MN09 11 sw:124]
+The front door's open. Inside!
+
+[D_MN09 11 sw:89]
+Got a key? Then the front door!
+
+[D_MN09 11 sw:122]
+Got a key? Then the front door!
+
+[D_MN09 11 sw:226 !sw:50]
+A trap! Beat all of them and the way will open.
+
+[D_MN09 11 sw:234 !sw:51]
+A trap! Beat all of them and the way will open.
+
+[D_MN09 11 loop]
+The front door's locked. Ganondorf isn't going to just let us stroll in.
+
+There are ways around on either side of the courtyard. Let's go find a key.
+---
+Either side could have one. Pick one, and if it's a dead end, try the other!
+---
+Last time we were in this castle, I had to break you out of a cell.
+
+This time, we're going in through the front door.
+
+[D_MN09A 50 layer:0 rally_won]
+Batting his magic right back at him...
+
+Have you done this before?
+
+[D_MN09A 50 layer:0 loop]
+He's using the princess as a puppet... Then we'll cut his strings.
+
+When she throws that ball of light, hit it back at her with your sword. Keep it going until it hits her.
+---
+If your arrows keep missing, save them. She's too quick for them.
+
+When the floor lights up under you, move! And watch for that sword of hers.
+---
+That isn't her fighting, {PLAYER}. It's him. Don't hold back.
+
+[D_MN09A 50 layer:1 wolf]
+Face him head on and let him come. I'll stop him in his tracks!
+
+While I hold him, grab on with [A] and wrench him over. Then go for his belly!
+
+Big as he is, he's no match for the two of us, {PLAYER}!
+
+[D_MN09A 50 layer:1]
+Watch which way he's coming from, and face him. Have your bow ready.
+
+That glow on his forehead... Put an arrow right into it as he charges!
+
+Keep your head, {PLAYER}. He's not getting past us!
+---
+When he crashes down, run in and hit him in the belly with your sword.
+---
+If he stops using those portals and just charges straight at you, it's time I made you a beast too.
+
+[D_MN09A 51 loop]
+This is it. Princess Zelda's up there... and so is Ganondorf.
+
+Come on, {PLAYER}. Let's finish this!
+---
+All the way to the top again...
+
+Zelda... we're almost there.
+
+[D_MN09A *]
+Keep your eyes on him, {PLAYER}. I've got your back.
+
+[D_MN09 *]
+All that time chasing Zant, and the real one was sitting in this castle the whole time.
+
+Hmph. Nobody tells me anything.
+
+Princess Zelda's in here somewhere. Let's keep moving, {PLAYER}!

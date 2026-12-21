@@ -1,0 +1,236 @@
+[D_MN10 0 !sw:3]
+Watch your step, {PLAYER}. This sand swallows anything that stands still too long!
+---
+See that handle sticking out of the sand? It's buried too deep to grab.
+
+Latch on to it and yank it free!
+---
+Once it's loose, grab it and pull it as far as it'll go.
+
+[D_MN10 0 !sw:90]
+That door's locked. There's got to be a key somewhere around here.
+---
+Those wooden boards look flimsy. Smash them and see what's behind!
+
+[D_MN10 1 !sw:81]
+This door won't budge... There must be torches around here, but it's so dark.
+---
+Hold up your lantern and look around. Light both torches by the door!
+
+[D_MN10 2 sw:67 !sw:30]
+One of those ghosts is still in here, {PLAYER}. I can feel it watching us...
+---
+You won't see it like that. Become a beast and use your senses, [X].
+---
+When it glows, hit it! Then pounce on it while it's down.
+
+[D_MN10 2 y<500 sw:30 !sw:62]
+The ghosts that ran off left their stink all over this place.
+
+Use your senses and follow the trail. It ends somewhere along the wall.
+---
+Something's buried under the sand where the trail ends. Dig it up!
+
+[D_MN10 2 y<500 sw:62 !sw:18]
+You dug up a handle! Grab it and pull as hard as you can.
+
+[D_MN10 2 y>700 !sw:99]
+That chandelier hanging in the middle... It looks sturdy enough to land on.
+
+Jump on and get across!
+
+[D_MN10 15 !sw:31]
+That lever by the column... Give it a push and watch what moves.
+---
+The walls turn with it. Push it until a way opens up.
+
+There's a chest in there, too. Watch for whatever's guarding it.
+---
+Don't forget to look up. Is there a spot on the ceiling you could latch on to?
+
+[D_MN10 15 !sw:77]
+Let's push that lever back the other way. The walls should line up differently.
+
+And didn't we pass a locked door? That key fits it, I bet.
+
+[D_MN10 3 !sw:31]
+That stink is strong in here... One of them is close, {PLAYER}.
+---
+Senses, [X]! Hit it when it glows, then finish it off!
+
+[D_MN10 4 y<500 !sw:71]
+That cage could be moved. Grab it and drag it around.
+
+If you put it in the right spot, you could climb up to that ledge.
+
+[D_MN10 4 y<500 !sw:39]
+That handle up there is holding the chandelier up by a chain.
+---
+Pull it out as far as it goes and let go. Then run under the chandelier before it comes crashing back down!
+
+[D_MN10 4 !sw:39]
+Another lever. Push it and see which walls turn this time.
+---
+There's a locked door up here. I bet the key is past those walls. Be careful of the dead things shuffling around!
+
+[D_MN10 5 !sw:97]
+The trail goes right through here... but where's the ghost?
+---
+Follow the scent with your senses and dig where it ends.
+
+[D_MN10 5 !sw:32]
+A handle! Pull it and see what that wall is hiding.
+---
+There it is! Senses, [X]. Hit it when it glows!
+
+[D_MN10 14 !sw:70]
+Something's skittering around in here... I can hear it, but I can't see it.
+---
+Whatever it is, your human eyes won't find it. Become a beast and use your senses, [X].
+---
+There's a chest down below, and a locked door. That key's for the door, I bet.
+
+[D_MN10 6 !sw:89]
+Another cage, another chandelier... We've seen this one before, more or less.
+---
+Push the cage over so you can climb up to the handle. Pull it all the way and let go.
+---
+This time, wait for the chandelier to come down, then climb on and jump across from it.
+
+[D_MN10 7 !sw:89]
+Those bones keep putting themselves back together! How rude.
+---
+Knock it to pieces, then drop a bomb on the pile before it gets back up.
+
+If you're out of bombs, check behind those boards in the corner.
+
+[D_MN10 12 !sw:105]
+Six torches and a statue... I don't think we're meant to light them all.
+---
+Light the wrong one and something tells me we'll regret it. Take a good look at that statue first.
+
+[D_MN10 8 !sw:33]
+The last one's in here, {PLAYER}! Senses, [X]!
+---
+It's splitting into three! Only one of them is real.
+
+Wait for them to face you, and go for the one that glows.
+
+[D_MN10 16 !sw:91]
+That lever moves the platform. Push it one way and it goes up, the other way and it comes down.
+---
+Raise it to reach the passage with the chest, then bring it back down for the locked door.
+
+[D_MN10 10 !sw:26]
+More of those invisible pests... Keep your senses up in here, [X].
+---
+That handle in the corner opens a wall, but not for long. Pull it all the way, let go, and run!
+---
+And there's a red pot near the far end. It's hiding someone, I bet.
+
+[D_MN10 11 !sw:100]
+More bone soldiers, and they won't stay down.
+---
+Knock them apart and bomb the pieces. Once all three are gone, those gates should open.
+
+[D_MN10 11 !sw:26]
+There's a door up high. Latch on to the targets on the walls to get there.
+
+And watch that spinning blade, {PLAYER}!
+
+[D_MN10B 51 !sw:26]
+That sword hanging in the middle... I don't like it one bit. Cut the ropes, and be ready.
+
+Whatever happens next, you can take it, {PLAYER}!
+---
+There's something holding that sword! You can't hit what you can't see. Become a beast and use your senses, [X]!
+---
+Bite it when it's about to swing. When it turns solid, change back and hit it with your bow and your sword!
+
+[D_MN10B 51 !has:SPINNER]
+It's gone! Now, what was it guarding? There's a chest up ahead.
+
+[D_MN10B 51]
+That spinner of yours... See those grooves in the walls? I bet it rides them.
+
+[D_MN10 13]
+Grooves on every wall! Ride them with your spinner.
+---
+Jump from one track to the other to dodge the traps. And don't get stuck going around in circles!
+
+[D_MN10 9 !has:SPINNER]
+Grooves in the walls, a strange slot in the floor... Nothing here we can use yet.
+
+There's a door off to the side. Let's try that way.
+
+[D_MN10 9 !sw:78]
+See that hole in the floor? It's shaped just like your spinner.
+
+Set it in there and spin!
+
+[D_MN10 9 !sw:17]
+Ride the groove up, and jump off near the top onto that platform in the middle.
+---
+There's another slot up there. Spin your spinner in it and see what rises!
+
+[D_MN10 9 !sw:24]
+A new track! Ride it all the way up to that big door.
+
+You did grab the big key, right?
+
+[D_MN10A 50 !sw:123]
+Those bones are huge! Ride the groove around the edge with your spinner.
+
+Don't let a pile of bones stand between us and that mirror, {PLAYER}!
+---
+Jump off the track and slam right into its spine! Dodge whatever it throws at you on the way.
+---
+Once it's down, spin in the middle. Ride up, switch tracks to dodge the fire, and hit the sword stuck in its head!
+
+[D_MN10 * flag:F_0685]
+There's nothing left for us here. Let's go find those shards, {PLAYER}.
+
+[D_MN10A 50 loop]
+That's the last of it! The way's open. The mirror has to be just ahead.
+---
+After everything, {PLAYER}... I can almost see home from here.
+
+[D_MN10 * sw:123]
+The way's open. The mirror has to be just ahead.
+
+[D_MN10 * has:SPINNER]
+Those grooves all over the walls... Your spinner can take us places our feet can't.
+
+Head back to that big hall past the gate and ride everything you can find.
+
+[D_MN10 * sw:26]
+Whatever that thing was guarding is still in its room. Let's go get it.
+
+[D_MN10 * sw:99]
+All four flames are burning again! And that big gate in the main hall is open now.
+
+Let's see what's on the other side.
+
+[D_MN10 * sw:94]
+Just one ghost left. Follow the last trail with your senses.
+
+[D_MN10 * sw:93]
+Two more ghosts to go. Careful not to mix up their trails!
+
+[D_MN10 * has:SMELL_POH]
+We know their stink now. Use your senses and follow the trail to the next ghost.
+
+[D_MN10 * sw:30]
+Three ghosts got away with the flames... We need some way to track them.
+
+That ghost you just beat... I wonder if it left anything behind. Maybe a smell?
+
+[D_MN10 * sw:67]
+Those ghosts took the flames! And one of them is still lurking in the main hall.
+
+[D_MN10 * loop]
+The Mirror of Twilight is supposed to be somewhere in here. Let's keep going, {PLAYER}.
+---
+A prison, way out in the middle of the desert...
+
+Whoever they locked up here, they really didn't want them getting out.

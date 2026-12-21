@@ -1,0 +1,209 @@
+[D_MN05 * fairy_missed empty_bottle]
+Did you see that? A little glowing thing popped out and flew off, and you just stood there gawking.
+
+You had an empty bottle! You could have caught it, if you'd been a bit quicker.
+
+[D_MN05 * fairy_missed bottle]
+That glowing little thing flew right off... You could have caught it, if you'd kept a bottle empty.
+
+Next time, be prepared. Honestly.
+
+[D_MN05 * fairy_healed empty_bottle]
+That glowing thing patched you right up! Lucky you.
+
+Then again, you had an empty bottle. Maybe you could have kept it for when you really need it. Just a thought.
+
+[D_MN05 * fairy_healed]
+That glowing little thing patched you right up. Lucky you. Don't expect me to do that for you.
+
+[D_MN05 * fairy_here empty_bottle]
+What's that glowing little thing flitting about? It doesn't look dangerous...
+
+You've got an empty bottle. Why not try scooping it up before it flies off?
+
+[D_MN05 * fairy_here bottle]
+What's that glowing little thing flitting about? It doesn't look dangerous...
+
+Too bad every one of your bottles is full. You'd better make do with looking at it.
+
+[D_MN05 22 !sw:105]
+We just got here, and you're already begging for my help? Can't you do anything by yourself?
+
+[D_MN05 22 !sw:71]
+There's a monkey stuck in a cage up there. Not that I care, but smash it open if you must.
+
+[D_MN05 22 alive:E_ws@0,12911]
+Still standing there? Those spiders on the vines will knock you off. Shoot them down with that pea shooter first.
+
+[D_MN05 22]
+Up the vines and through the door. Do I really have to tell you that?
+
+[D_MN05 0 has:BOOMERANG !sw:101]
+See that chest dangling from the ceiling? Cut it down with the boomerang.
+
+[D_MN05 0 !sw:49]
+Four torches, and not one of them lit. You do still have that lantern, don't you?
+---
+What, you want it spelled out? Light every last one. Then see what moves.
+
+[D_MN05 0 sw:72 !sw:88]
+That door's choked with cobwebs. Burn them away. Your lantern's good for something, at least.
+
+[D_MN05 1 has:BOOMERANG !has:BOSS_KEY]
+Four pinwheels by that gate... and look at the marking on the ground.
+---
+They don't just need to spin. They need to spin in the right order. Follow the shape on the floor, one corner to the next.
+---
+Ugh, still? Lock on to all four in that order, then let the boomerang fly.
+
+[D_MN05 1 !sw:21]
+The bridge is wrecked. Somebody's been having fun at our expense...
+---
+That monkey's hanging around over there. Jump toward it, and it'll fling you across. How convenient.
+---
+On the other side, burn the web off that door.
+
+[D_MN05 1 !sw:76 !has:DUNGEON_EXIT !has:DUNGEON_BACK]
+Did one of those pots just twitch? Pick it up and see.
+
+[D_MN05 2 !sw:72]
+Another monkey, stuck on top of that pole. They really get themselves into a mess, don't they?
+---
+Roll into the pole. Hard. Keep it up while it wobbles, and the cage will come down.
+
+[D_MN05 9 !sw:11]
+There's a chest right in front of you. Do you want me to open it for you, too? Didn't we pass a locked door?
+
+[D_MN05 9 has:BOOMERANG]
+Stand on the bridge and hit its pinwheel with the boomerang. It'll turn you around to where you need to go.
+
+[D_MN05 3 !sw:62]
+That plant down at the bottom is in the way. One of those bomb bugs would take care of it.
+---
+Grab a bug and throw it before it blows up in your face. Eee hee!
+---
+Then across, and up the vines. Shoot the spiders first. Or were you waiting for me to do it?
+
+[D_MN05 3 !sw:43]
+That rock up above is blocking a door. Carry a bomb bug over and throw it at it.
+---
+And the plant down below was sitting on a chest. Just saying.
+
+[D_MN05 7 !sw:27]
+That thing will gobble you up if you let it. Hit it until its head droops.
+---
+Then feed it one of those exploding bugs. Right in the middle!
+
+[D_MN05 7 !sw:62]
+It coughed up a key. And that cage over there has a lock on it. Even you can figure this one out.
+
+[D_MN05 5 !sw:43]
+There's a chest sitting on top of that pole. Roll into it and knock the chest loose.
+---
+Then across the water. Watch for whatever's lurking in it. Light the torches at the far end.
+---
+That monkey's cage is locked. You've got a key now, haven't you? Don't make me say it twice.
+
+[D_MN05 5 has:BOOMERANG]
+Lighting those torches got us this far. What happens if you blow them out with the boomerang?
+
+[D_MN05 4 has:BOOMERANG !sw:113]
+Those pinwheels turn the bridges. Stand on one and hit its pinwheel.
+---
+That cage is only hanging by a rope. Cut it with the boomerang.
+
+[D_MN05 4 !sw:108 sw:71 sw:72 sw:62 sw:43]
+All four of them are here, and they look like they're up to something.
+
+Follow them. Jump to the one swinging, and they'll pass you along.
+
+[D_MN05 4 !sw:108]
+That gap's far too wide to jump. Those monkeys seem to know their way around here...
+
+Free a few more, and maybe they'll be good for something.
+
+[D_MN05 10 !sw:115]
+That rock's in the way, and you can't reach it with a bug in your hands.
+---
+Ugh, fine. Lock on to a bug, then the rock, and let the boomerang do the carrying.
+---
+There's a key across the water too. Clear the plant out of it first.
+
+[D_MN05 11 !sw:117]
+Two pinwheels on that gate. Hitting one won't do it.
+---
+Lock on to both, then throw. One throw, both pinwheels. It's not that hard!
+
+[D_MN05 19 !sw:15]
+There's a web over that hole in the floor. Burn it and drop in.
+---
+Whatever's caged down there, a sword will open it. You've done this enough times by now!
+
+[D_MN05 12 has:BOSS_KEY sw:121 !flag:M_022]
+Break those pots before you go in. Who knows what's in them? You'll need all the help you can get.
+
+[D_MN05 12 !sw:121 sw:113 sw:115 sw:117 sw:15]
+Every one of those monkeys is here. Jump to them and let them swing you across.
+
+[D_MN05 12 !sw:121]
+That gap's too wide for the monkeys we've got. It'll take the whole troop.
+
+Go find the ones still stuck in cages.
+
+[D_MN05 * flag:M_022]
+There's nothing left for us here. Let's go!
+
+[D_MN05 * sw:121 has:BOSS_KEY]
+Past that rope of monkeys is a big door. Whatever's behind it is in our way. Get moving!
+
+[D_MN05 * sw:121]
+That big door needs a big key. Remember the gate with the four pinwheels, near where the bridge was broken?
+
+[D_MN05 * sw:113 sw:115 sw:117 sw:15]
+That's all of them. Now to that wide gap past the turning bridges. They'll get us across.
+
+[D_MN05 * has:BOOMERANG]
+Pinwheels everywhere in this place, and now you've got the thing that spins them.
+
+There are still monkeys locked up all over. Free them. I have a feeling we'll need every last one.
+
+[D_MN05 * sw:71 sw:72 sw:62 sw:43]
+Four monkeys free. They went off into the room with the big gap, I think. Follow them.
+
+[D_MN05 * sw:72]
+That one led us somewhere new. There's a door in the big hall we haven't burned our way through yet.
+
+[D_MN05 * sw:71 loop]
+That monkey went on ahead. It's not like we have anything better to follow.
+---
+The animals around here sure do like you. Must be all that time you spent on four legs. Eee hee!
+
+[D_MN05 * loop]
+It's so dark and damp in here. Keep that lantern handy.
+---
+And don't ask what we're looking for. You'll know it when you see it.
+
+...Probably. Eee hee!
+
+[D_MN05B 51 !sw:108]
+Clear those plants out first, and don't lose sight of that big ape.
+---
+When he throws something at you, run at the pole he's on. Make him fall off!
+---
+What are you waiting for? While he's on the ground, let him have it. Again and again, until he stays down.
+
+[D_MN05B 51 !has:BOOMERANG]
+He dropped something when he ran off. Are you just going to stare at it?
+
+[D_MN05B 51]
+That pinwheel over the door... You know what to do with that boomerang, don't you?
+
+[D_MN05A 50 flag:M_022]
+It's over. Now, let's see about what we came for.
+
+[D_MN05A 50]
+Those two heads keep their mouths wide open. Lock on to a bomb bug, then a mouth, and throw!
+---
+For the big one, the monkey is bringing you a bug. Catch it with the boomerang and feed it to that thing.
+---
+When the head comes crashing down, hit its eye. Then back off before it spits at you!

@@ -1,0 +1,344 @@
+[D_MN11B 51 !has:IRONBALL]
+Somebody's been guarding this place... and he swings that iron ball like it weighs nothing.
+
+Don't stand in front of him!
+
+He's got the muscle, but you've got the speed, {PLAYER}. Use it!
+---
+He's slow to turn around. Get behind him and go for his back!
+---
+When his ball slams into the floor, it takes him a moment to yank it back out.
+
+That's your chance. Get behind him and let him have it!
+
+[D_MN11B 51 !got:TASTE]
+That iron ball of his is yours now, {PLAYER}. Let's see what it can do.
+
+Those walls of ice in the back look like they'd shatter with one good swing...
+---
+Swing the iron ball at the ice and see what's hiding behind it.
+
+[D_MN11 1 !flag:M_059]
+The wife wants to talk to you. It's their house, so...
+
+Go on, {PLAYER}. Maybe she knows something about the mirror.
+
+[D_MN11 1 has:LV5_BOSS_KEY !flag:F_0266]
+We've got the bedroom key! The mirror has to be in there.
+
+The bedroom's at the very top of the courtyard. Let's go, {PLAYER}!
+
+[D_MN11 1 flag:TEST_004 !flag:F_0065]
+The soup's done, so let's ask her again.
+
+Maybe some warm food jogged her memory this time...
+
+[D_MN11 1 flag:TEST_003 !flag:F_0064]
+Let's ask her again. Maybe she'll remember where she put that key now.
+
+[D_MN11 2 got:TOMATO_PUREE !flag:TEST_003]
+That hairy guy's been staring at the pumpkin you're holding...
+
+Ordon pumpkin in a yeti's soup... Your village sure gets around. Give it to him!
+
+[D_MN11 2 got:TASTE !flag:TEST_004]
+Go on, give him the cheese. It's what he wanted for the soup, right?
+
+[D_MN11 2 !sw:90 !has:DUNGEON_EXIT !has:DUNGEON_BACK]
+Hey... Did that pot behind the crates just wiggle?
+
+Pick it up and see what's inside.
+
+[D_MN11 3 !sw:1]
+That door's barred shut...
+
+And that switch on the floor pops right back up when you step off.
+---
+Those ice blocks would keep a switch pressed down!
+
+Careful, though. Once they start sliding, they don't stop until they hit something.
+---
+Use the other blocks as walls. Slide one into place so the next one stops right where you need it.
+
+[D_MN11 3 !has:IRONBALL]
+That block and that switch are frozen solid. There's nothing we can do about them yet...
+
+For now, the door you just opened is our way forward. We'll come back once you've got something heavy enough to crack that ice.
+
+[D_MN11 3 !sw:2]
+That iron ball should crack the ice on the stuck block and on the switch in the middle.
+---
+Now you need a block sitting on that middle switch.
+
+Same trick as before: line up one block as a wall, then slide the other one into it.
+---
+Once the door up top opens, stack the blocks so you can climb up to it.
+
+[D_MN11 4 y>1500 !has:LV5_BOSS_KEY]
+This big door up here... I bet it's the bedroom.
+
+It's locked tight. We need the key the wife keeps forgetting about.
+
+[D_MN11 4 y<500 !sw:3]
+There's a lump of snow over there that doesn't look natural...
+---
+Something's buried under it, I think. And who digs better than a beast?
+
+[D_MN11 4 y<500 sw:5 !sw:13 !sw:15]
+Another lump of snow, right where there wasn't one before...
+
+Turn into a beast and dig!
+
+[D_MN11 5 y<500 !got:TOMATO_PUREE sw:200 !sw:70]
+Those icicles weren't just ice! I knew something was off about them.
+
+The door's shut tight. Looks like we're not leaving until they're gone.
+---
+Keep your shield up, {PLAYER}, and don't let them both get at you at once.
+
+[D_MN11 5 y<500 !got:TOMATO_PUREE !sw:70]
+This is the room the wife marked on the map. The key should be around here...
+
+How about that big chest?
+---
+And watch those icicles overhead. Something about them doesn't look right to me...
+
+[D_MN11 5 y<500 !got:TOMATO_PUREE]
+That's taken care of. Now, that big chest... The key has to be in there, right?
+
+[D_MN11 5 y>500 !has:IRONBALL]
+There's a chest over there, but no way to reach it.
+
+That chandelier is the only thing close to it... We'll need something heavy to get it moving.
+
+[D_MN11 6 !has:IRONBALL]
+Those big ice monsters... Your sword won't even chip them.
+
+Let's not waste time here until we've got something heavier.
+
+[D_MN11 6 !sw:127]
+Something creepy is hiding in here. A ghost, I think...
+
+Turn into a beast and use your senses to see it.
+
+[D_MN11 7 y<500 wolf !has:IRONBALL !sw:172 !flag:F_0266]
+Whoa, whoa! I know what you're thinking. But it's empty air all the way across.
+
+No ledges, nothing. Way too far for one jump.
+---
+Don't wear yourself out trying from this side. Whoever left it there didn't get to it from here.
+
+Let's leave it for now. There's bound to be another way to it.
+
+[D_MN11 7 y<500 wolf has:IRONBALL !sw:172 !flag:F_0266]
+Whoa, whoa! I know what you're thinking. But it's empty air all the way across.
+
+No ledges, nothing. Way too far for one jump.
+---
+If we can't get across to it, maybe we can come down on top of it.
+
+What's right above that ledge? The floor upstairs, I bet.
+
+[D_MN11 7 y<500 !has:IRONBALL !sw:172 !flag:F_0266]
+That chest over there... It's much too far to jump.
+---
+Don't wear yourself out trying from this side. Whoever left it there didn't get to it from here.
+
+Let's leave it for now. There's bound to be another way to it.
+
+[D_MN11 7 y<500 has:IRONBALL !sw:172 !flag:F_0266]
+That chest is still sitting there, out of reach...
+---
+If we can't get across to it, maybe we can come down on top of it.
+
+What's right above that ledge? The floor upstairs, I bet.
+
+[D_MN11 7 y>500 has:IRONBALL !sw:172]
+That floorboard looks rotten through...
+
+Something heavy would go right through it. I wonder what's underneath?
+
+[D_MN11 8 y<500 !sw:5]
+There's a big chest across those planks. Could be something useful.
+
+Take it slow. Those planks don't look like they'd hold much.
+
+[D_MN11 8 y>500 !has:IRONBALL]
+A chest up there, and only that chandelier near it... We need something heavy to get it swinging.
+
+[D_MN11 11 !sw:68]
+This is the last spot the wife marked. It'd better be right this time...
+---
+Keep moving, {PLAYER}! Those icicles drop the moment you stand still.
+
+Watch for their shadows on the floor and beat every last one of these monsters.
+
+[D_MN11 11 !sw:91]
+That's all of them! Now, that chest...
+
+[D_MN11 0 y<500 has:IRONBALL !sw:65]
+These suits of armor give me the creeps... Doesn't it feel like they're watching us?
+
+I bet that iron ball would make short work of them.
+---
+And I've got a feeling one of them isn't as empty as it looks...
+
+[D_MN11 0 y<500 sw:65 !sw:21]
+That ghost came out of the armor, {PLAYER}! Turn into a beast and use your senses to chase it down.
+
+[D_MN11 4 y>1500 !flag:F_0266]
+This is it, {PLAYER}. The bedroom. I can feel the mirror's power from here...
+
+Ready?
+
+[D_MN11 5 y>500]
+There's a chest out of reach... but that chandelier swings right past it.
+---
+Give the chandelier a good whack with the iron ball, then jump on while it swings.
+---
+If you fall, look for ice on the walls. Smash it, and there might be a spot you can latch on to underneath.
+
+[D_MN11 7 y>500]
+Another cannon. Remember what the sign said? Ammo first, then a bomb.
+
+If you're out of cannonballs, look around the rooms near here. There might be a tray with one waiting.
+
+[D_MN11 8 y>500]
+That chandelier could carry you over to the chest.
+---
+Swing the iron ball at it to get it moving, then jump on!
+---
+There's ice on the wall over there, too. Smash it and you might find a spot to latch on to for getting back.
+
+[D_MN11 0 y>500]
+Those chandeliers... They'd swing if you hit them with that iron ball, wouldn't they?
+
+Ride them across to whatever's at the end!
+
+[D_MN11 * flag:F_0266]
+We have the shard. We're done with all this ice.
+
+I hope those two warm up now...
+
+Two pieces left, {PLAYER}.
+
+[D_MN11 * has:LV5_BOSS_KEY]
+We have the bedroom key! The bedroom's at the very top of the courtyard.
+
+[D_MN11 * flag:F_0065]
+The wife marked one more spot on the map. Check the map and head there!
+
+[D_MN11 * flag:TEST_004 loop]
+The soup's done. Let's go see if the wife remembers anything now.
+---
+All that cooking for her, and she can barely remember where she put things...
+
+Hmph. I suppose that's what devotion looks like.
+
+[D_MN11 * got:TASTE]
+We've got the cheese. Back to the kitchen with it!
+
+[D_MN11 * has:IRONBALL]
+That iron ball can break a lot of ice around here...
+
+Wasn't there ice blocking something in the room where we got it?
+
+[D_MN11 * flag:F_0064]
+The wife marked another spot on the map. Let's check it.
+
+Something tells me we'll find more than a key there, though...
+
+[D_MN11 * flag:TEST_003 loop]
+The soup's cooking. Let's go ask the wife about the key again.
+---
+That fish broth... It's the same stink that led us all the way up this mountain!
+
+If you've got an empty bottle, scoop some up. There's not much else to eat in this place.
+
+[D_MN11 * got:TOMATO_PUREE]
+A pumpkin, not a key... Well, that hairy guy in the kitchen mentioned soup. Let's bring it to him.
+
+[D_MN11 * flag:M_059 loop]
+The wife marked a room on the map. Open the map and let's go take a look.
+---
+Did you see her shivering, {PLAYER}? A yeti, cold... in her own house?
+
+If you ask me, that mirror shard is behind it. All the more reason to find it fast.
+
+[D_MN11 * flag:M_058]
+The wife wanted to talk to you. Let's go back and hear what she has to say.
+
+[D_MN11B 51]
+Cheese? Now we're running errands for the yeti's kitchen...
+
+Well, it's what the wife marked. Let's take it back to that hairy guy.
+
+[D_MN11A 50]
+It's the mirror shard... It's twisting her into something else!
+
+She's spinning like a top. Your sword won't do much against all that ice.
+
+Hang in there, {PLAYER}! We can still get her back.
+---
+That iron ball of yours. Hit her with it, again and again!
+---
+When the ice starts falling, watch the shadows on the floor and get clear.
+
+If you need hearts, smash one of those ice chunks. Then go back to hitting her!
+
+[D_MN11 1]
+She's still shivering...
+
+The sooner we find that shard, the better.
+
+[D_MN11 2]
+That soup smells better than it has any right to.
+
+There's not much to eat in this frozen place. Bring an empty bottle and scoop some for later.
+
+[D_MN11 3]
+The way up is open. Climb on top of the blocks to reach the upper door.
+
+[D_MN11 4 y<500]
+A cannon, in a house? These yetis are full of surprises.
+
+There was a sign about how to use it. Something about ammo first...
+---
+Put in something heavy as the ammo first, like one of those iron cannonballs. Then a bomb to set it off.
+
+Aim it at whatever's in our way!
+
+[D_MN11 4]
+This courtyard connects everything. If we're stuck, there's probably a door up here we haven't tried.
+
+[D_MN11 5]
+Watch those icicles. Things around here tend to fall at the worst possible moment.
+
+[D_MN11 6]
+That cold breath has to come from somewhere. Follow it to the monster making it!
+
+Then show it that iron ball.
+
+[D_MN11 7]
+Watch out for those bats, and don't rush across anything that looks flimsy.
+
+[D_MN11 8]
+We've already been through here. If you're looking for a key, the courtyard snow might be worth another look.
+
+[D_MN11 9]
+So much ice... It's like the whole room is frozen over.
+
+That iron ball can smash through the thin walls, and a cannon shot could take out the rest.
+
+[D_MN11 11]
+We've got the key! The bedroom's at the top of the courtyard.
+
+[D_MN11 13]
+These monsters aren't going to let us through. Clear them out and the way should open.
+
+[D_MN11 * loop]
+That smell from the reekfish led us all the way up here... and the mirror shard has to be in this mansion.
+
+Let's look around. Someone has to live here.
+---
+Shivering, {PLAYER}? Then let's find that shard fast. Your shadow's the coziest spot on this whole mountain.

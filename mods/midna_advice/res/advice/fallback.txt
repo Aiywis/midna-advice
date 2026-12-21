@@ -1,0 +1,9 @@
+[* * flag:F_0250]
+Hmm... I can't think of anything useful to tell you here, {PLAYER}.
+
+Try asking me again somewhere else.
+
+[* *]
+Advice? Here? I've got nothing.
+
+Don't look at me like that. Go find somewhere worth asking about.

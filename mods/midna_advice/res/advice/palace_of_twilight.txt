@@ -1,0 +1,317 @@
+[D_MN08 * flag:F_0570]
+It's done. Zant's gone, and my people can breathe again.
+
+Hyrule can't wait, though. Let's get back to the mirror, {PLAYER}.
+
+[D_MN08A * flag:F_0570]
+We're done here. Back to the mirror, {PLAYER}. Princess Zelda needs us.
+
+[D_MN08 10]
+He's through there, {PLAYER}. I can feel it.
+
+Whatever he throws at you, don't let him get inside your head. Not this time.
+
+[D_MN08 9 sw:9]
+The door's open. He's waiting in there.
+
+[D_MN08 9]
+Those beasts again, and more of that fog... Take them as they come, {PLAYER}.
+
+Once they're bunched up, let the light in your sword out with a spin attack.
+---
+Then the big door. You did pick up the key from the top of the tower, didn't you?
+
+[D_MN08 8 sw:41]
+That chest should have a key in it.
+
+Then hop onto the platform heading deeper in, and take the stairs up to the locked door.
+
+[D_MN08 8 sw:40]
+One of his heads down. There's another one around here somewhere.
+
+Latch on to the spot on the ceiling and ride the platform, then look for something to latch on to across the room.
+
+[D_MN08 8]
+Beasts first. Let me make you a beast, then I'll put up an energy field: hold [B], catch them all inside, then let go.
+
+Then back to your own shape, and clear away the darkness with your sword.
+---
+Four spheres, close together... Hitting them one at a time won't do.
+
+Stand right in the middle of all four and let loose a spin attack. Light them all at once.
+---
+The platforms are moving now. Ride them across, and latch on to the spot near the wall to reach the next of his heads.
+
+[D_MN08 11 has:BOSS_KEY sw:118]
+That's the last of his heads in here. Grab the key from the chest and use it on the locked door.
+
+[D_MN08 11 has:BOSS_KEY sw:110]
+More of his heads have shown up. Break every one of them.
+
+When the last one goes, I bet a chest shows up.
+
+[D_MN08 11 has:BOSS_KEY]
+We've got the big key. Now back down, through the fog.
+---
+See those two spheres side by side? Light them both, quickly, one right after the other.
+
+A platform will start moving. Ride it over to his head and break it.
+
+[D_MN08 11]
+This tower... there's something at the very top. I'd bet on a big key.
+---
+That fog over the gap won't stay away for long. Push it back with a spin attack, then jump while it's gone.
+---
+Then just keep climbing. Latch on to one spot after another, back and forth, all the way up.
+
+And swat those birds before they knock you off.
+
+[D_MN08 7 sw:99]
+Got the key? Good. Now those three spheres close together...
+
+Stand between all three and do a spin attack. A platform should carry you up to the locked door.
+
+[D_MN08 7 sw:70]
+Up the new stairs. Hit the sphere at the top and ride the platform across.
+---
+Then break his heads. All of them. A second pair shows up once the first ones are gone.
+
+[D_MN08 7]
+Two little lights by the door, and two empty hollows farther in... Same idea as the Pedestals outside.
+
+Clear the darkness with your sword first.
+---
+Carry one light into the hollow on one side, and the other into the hollow on the other side.
+
+Light on both sides, and a way up should appear.
+
+[D_MN08 0 sw:63]
+Our light, in your sword, {PLAYER}... It worked!
+
+The way into the main palace is open to us now. Up the stairs.
+---
+That shadow pouring down the steps won't stop coming, so don't try to clear it all.
+
+Charge up a spin attack and release it, then dash through before it closes again.
+
+[D_MN08 * sw:63]
+The Sols are safe and their light's in your sword. There's nothing left for us out here.
+
+Zant's in the main palace. Back to the plaza and up the stairs.
+
+[D_MN08 0 sw:60 flag:F_0312]
+That's the second Sol! Set it on the empty Pedestal, right beside the first.
+
+[D_MN08 0 sw:60]
+One Sol is home! Look at it shine...
+
+OK. The other one's still somewhere in the other wing. Let's go get it, {PLAYER}.
+
+[D_MN08 0 sw:61 flag:F_0311]
+That's the second Sol! Set it on the empty Pedestal, right beside the first.
+
+[D_MN08 0 sw:62 flag:F_0311]
+That's the second Sol! Set it on the empty Pedestal, right beside the first.
+
+[D_MN08 0 sw:61]
+One Sol is home. The other one's in the other wing.
+
+[D_MN08 0 sw:62]
+One Sol is home. The other one's in the other wing.
+
+[D_MN08 0 flag:F_0312]
+We made it out with the Sol, {PLAYER}... We actually made it!
+
+See the Pedestals of Light by the steps? Two hollows, both empty. That's where the Sols belong.
+---
+Set it on one of the Pedestals. And walk it past my people on the way. Its light is theirs.
+
+[D_MN08 0 flag:F_0311 loop]
+We made it out with the Sol, {PLAYER}... We actually made it!
+
+See the Pedestals of Light by the steps? Two hollows, both empty. That's where the Sols belong.
+---
+Set it on one of the Pedestals. And walk it past my people on the way. Its light is theirs.
+---
+They're still waiting for their princess to come home... after everything.
+
+Not yet. I'll face them when Zant's gone.
+
+[D_MN08 0 sw:47]
+We left the Sol behind. Wherever that hand dropped it, that's where we'll find it.
+
+Bring it back here, to the Pedestals of Light.
+
+[D_MN08 0 sw:45]
+The Pedestals of Light are empty. Zant took the Sols... no wonder everything's so dark.
+
+The way into the main palace is sealed until they're back. Let's search the two wings.
+---
+Either wing will do. Zant hid something at the end of each. ...He must have.
+
+[D_MN08 0 loop]
+This is it. My home... and Zant's sitting in it like he owns it.
+
+Whatever the people here look like now, don't raise your sword at them. ...Please.
+---
+The light here was always soft. Gentle. People were gentle in it, too.
+
+Look at it now. ...Let's give it back to them, {PLAYER}.
+
+[D_MN08B 51 sw:47]
+That's a Sol! Our light... And that hand of Zant's won't let go of it.
+
+Hit the hand until it drops the Sol, then grab it.
+---
+The door out is up high. Set the Sol in the hollow in the middle: its light raises the steps.
+
+Climb up, then latch on to the Sol with your claw and pull it up to you.
+
+[D_MN08B 51]
+That's not really him. Just an image he left behind.
+
+It's the image that matters, not the little things it throws at you. Keep hitting it until it breaks apart.
+
+It's only a shadow of him... You can do this, {PLAYER}.
+
+[D_MN08 2 sw:47 !sw:60]
+Keep moving with the Sol... and watch the floor. That hand's shadow could show up anywhere.
+---
+Set the Sol in the hollow in the middle. Its light lifts the steps.
+
+Run up, and pull the Sol to you with your claw before the hand gets there.
+---
+If the hand does get it, it takes the Sol back where we found it. We'll just have to go get it again.
+
+[D_MN08 1 sw:47 !sw:60]
+Almost out of this wing. Keep the Sol close and head for the plaza.
+
+If that hand's shadow shows up, don't stop to watch it.
+
+[D_MN08 2 sw:12]
+Two chests appeared when his head broke. One should have a key.
+
+Then look for spots to latch on to. One leads up to the ceiling, and from there to the locked door.
+
+[D_MN08 2]
+This fog won't let you stay human. Fine, go through it as a beast. I'll change you back on the other side.
+---
+One of his heads is floating around in here. Break it and see what turns up.
+
+[D_MN08 1 sw:11]
+There's the key. Now latch on to those spots and make your way to the locked door.
+
+[D_MN08 1]
+His face, floating around my home... Break it, {PLAYER}.
+
+Watch out for the balls of energy it spits. Get out of the way, or keep your shield up.
+
+[D_MN08C 52 sw:91 sw:47]
+The second Sol! Hit that hand until it lets go.
+---
+Set the Sol in the hollow in the middle so its light raises the steps.
+
+Then latch on to the spots on the walls to get up high, and pull the Sol up to you with your claw.
+
+[D_MN08C 52 sw:91]
+A Sol! Our light... Hit that hand of Zant's until it lets go.
+---
+Set the Sol in the hollow in the middle so its light raises the steps.
+
+Then latch on to the spots on the walls to get up high, and pull the Sol up to you with your claw.
+
+[D_MN08C 52 sw:47]
+Another one of his images. Same as before: it's just a shell.
+
+Keep hitting it until it falls apart.
+
+You beat the last one. You'll beat this one too.
+
+[D_MN08C 52]
+That isn't him. It's only an image, standing in his place.
+
+Ignore the little things it throws. Keep hitting the image until it falls apart.
+
+An image can't stop you, {PLAYER}. Go!
+
+[D_MN08 5 sw:91 !sw:63]
+Set the Sol in the hollow, climb the steps its light raises, then pull it up to you with your claw.
+
+And keep an eye on the floor for that hand's shadow.
+
+[D_MN08 4 sw:91 !sw:63]
+Carry the Sol across on the platforms. Slowly.
+
+If you fall, hit the sphere down there. It'll bring a platform back for you.
+
+[D_MN08 5 sw:14]
+That's all of them. There's a key in that chest.
+
+Change back to your own shape and latch your way down. The locked door leads on.
+
+[D_MN08 5 loop]
+Beasts. Three of them. Let me make you a beast and put up an energy field: hold [B], catch all three inside, then let go.
+
+If one of them survives, the others get back up.
+---
+Then his heads. Break all of them, and something should turn up.
+---
+Don't ask me what those beasts used to be.
+
+Just... make it quick, {PLAYER}.
+
+[D_MN08 4 sw:13]
+That's the key. On to the door at the far end.
+
+[D_MN08 4]
+Latch on to those spots, then ride the platforms across.
+
+Keep your shield up while you jump. His heads like to shoot at anyone on a ledge.
+---
+Break the head guarding the far side. I bet a chest shows up.
+
+[D_MN08A 10]
+There he is. On MY throne.
+
+[D_MN08D 53]
+This is where we found the first Fused Shadow... He's mocking us.
+
+Lock on to him with [L] and pull him close with the boomerang. Then strike!
+
+We won here once already, {PLAYER}. We'll win again.
+
+[D_MN08D 54]
+Run at him, but don't fall off. Block or dodge what he throws.
+
+The moment his attack ends, he's open. Strike!
+
+[D_MN08D 55]
+Underwater, again. Put on the Zora armor and make yourself heavy.
+
+When he stops attacking, latch on to him with your claw, pull him in, and slash!
+---
+If he hides in one of those shelters, wait for him to show himself, then pull him out.
+
+[D_MN08D 56]
+Hopping from pole to pole like that big ape...
+
+Roll into the pole he's standing on. Shake him hard enough and he'll fall. Then strike!
+
+[D_MN08D 57]
+He's huge! Keep looking up, and don't stand where he's about to land.
+
+Lock on to his foot and hit it with that iron ball. That should cut him down to size. Then chase him down!
+
+[D_MN08D 60]
+No more tricks. It's just you and him now, {PLAYER}.
+
+When he flails his arms, get in close and strike. When he spins, back off.
+---
+Once he stops spinning, he's dizzy. That's your chance!
+
+...You've got this. I know you do.
+
+[D_MN08D *]
+Wherever he drags us, use what worked there the first time.
+
+He wants us scared. Don't give him the satisfaction.

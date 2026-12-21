@@ -1,0 +1,7 @@
+{
+  "id": "com.aiywis.midna_advice",
+  "name": "Midna's Advice",
+  "version": "@PROJECT_VERSION@",
+  "author": "Aiywis",
+  "description": "Adds \"Ask for advice\" to Midna's menu: room-specific hints for every dungeon."
+}

@@ -1,0 +1,351 @@
+[D_MN07 * flag:F_0268]
+That's the last piece. The mirror's whole again...
+
+Let's get back down to the desert, {PLAYER}. My world is waiting.
+
+[D_MN07 0 !sw:1]
+That big door is shut tight behind a gate...
+
+Hey, didn't something glint up above it just now?
+---
+That shiny thing over the door... I bet it's some kind of switch.
+
+It's too high to reach. Maybe something from your bow would get its attention?
+
+[D_MN07 16 loop]
+A shop, all the way up here? Stock up while you can. Who knows what's waiting farther in.
+---
+Somebody back in that bar said these birds are the ancestors of your people...
+
+You must have lost a lot of feathers along the way.
+
+[D_MN07 1]
+Those blue blocks look awfully flimsy...
+
+I wouldn't stand around on them if I were you. Keep moving, {PLAYER}!
+---
+See that Oocca? Funny little thing... It's got wings, though.
+
+I wonder... If you picked one up and jumped, would it carry you?
+---
+Pick up an Oocca and jump. It'll flap you across the gap.
+
+If a ledge is too high, latch on to the vines with that claw of yours. There might be another Oocca waiting up there.
+
+[D_MN07 2 sw:25 !sw:116]
+Those big propellers outside aren't turning. We'll never get across like that...
+
+If I had to guess, whatever starts them is somewhere in this tower.
+---
+Didn't you see a ball hanging up high, behind the propellers?
+
+Latch on to it and hang there. You're too light to drag it down by yourself, so put on something heavy!
+---
+Keep your eyes open up there, too. You never know what's tucked away near the top.
+
+After that, look for a second hanging ball lower down. Pull that one down the same way, and see if the propellers outside start up.
+
+[D_MN07 2 sw:116]
+Listen, {PLAYER}! The propellers outside are spinning now!
+
+Think you could latch on to those blades and ride them across?
+
+[D_MN07 2 !sw:2]
+This tower must connect the whole city...
+
+There's a door up on a ledge we can't reach on foot. Hmm...
+---
+Remember those Oocca? One of them could carry you over to that door.
+
+Grab one at the top of the stairs and jump!
+
+[D_MN07 6 !sw:2]
+That bridge is pulled all the way back. We can't get across like this!
+---
+Look at that slot in the floor... Doesn't it look like it was made for that little spinner of yours?
+---
+First, latch on to the vines to get up to the slot.
+
+Then ride your spinner into it and keep spinning until the bridge comes all the way out!
+
+[D_MN07 6 sw:2 !sw:24]
+The bridge is out! Let's see what's on the other side.
+
+[D_MN07 6 sw:24 !sw:25]
+Did you see the size of that thing, {PLAYER}? It smashed the bridge to bits!
+
+Well, we're not going back that way...
+---
+There's a door nearby. And those vines on the pillar... You could latch on to them and drop down on the far side.
+
+[D_MN07 6]
+Now that you've got two of those claws, the gaps that stopped us before shouldn't be a problem.
+
+Look for spots you can latch on to, one after another.
+
+[D_MN07 10 sw:25 y<-1500 !sw:36]
+A gate, way down here...
+
+There's usually a switch somewhere near these things. Did you see anything shiny around here?
+
+[D_MN07 10 !sw:17]
+Rooms like this always have something tucked away. Take a good look around.
+
+Maybe try looking up?
+---
+Hop up onto that block. Is there a spot on the ceiling you could latch on to with [L]?
+
+Who knows what's up there? Only one way to find out.
+
+[D_MN07 10 sw:17 !sw:6]
+OK, you've got the key. Now we need a locked door to use it on.
+
+We haven't checked the other side of the city yet. Let's see what's over there.
+
+[D_MN07 3 !sw:3]
+Another bridge that's pulled back...
+
+You remember what to do with a slot like that, right?
+---
+Get rid of those plants with teeth first. I don't think you want them chewing on you while you spin.
+
+Then ride your spinner into the slot until the bridge comes all the way out.
+
+[D_MN07 3 sw:3 !sw:17]
+That door past the bridge is locked.
+
+There's probably a key around here somewhere. Did we look everywhere on the other side of the city?
+
+[D_MN07 3 sw:3 !sw:6]
+There's that locked door! Use that key on it, quick!
+
+[D_MN07 4 y<-1500]
+Now this is where having two of those claws pays off.
+
+Latch on to one of those hanging columns with [L], then aim the other one at the next spot before you let go.
+---
+Keep going from spot to spot, {PLAYER}. Stop to think, and you'll fall!
+
+And I spotted a treasure chest down here. Who knows what's inside?
+
+[D_MN07 4 !sw:132]
+That propeller is blowing everything away... We'll never get past while it's running.
+
+There's got to be a way to shut it off.
+---
+Didn't something shiny catch your eye near those pots?
+
+Could that be what runs the propeller? Try hitting it from where you're standing.
+---
+That crystal near the pots is too far to reach on foot.
+
+Try your bow, or that claw of yours. Anything that hits it should do.
+
+[D_MN07 4]
+That propeller finally stopped. Phew!
+
+Now latch on to the vines and keep going past it.
+
+[D_MN07 5 y<-3500]
+We're way down at the bottom now...
+
+I've got a bad feeling about what's behind that door. Get ready for a fight, {PLAYER}!
+
+[D_MN07 5]
+This room goes a long way down...
+
+Jumping down from up here would be a bad idea. Unless you had a set of wings, of course...
+---
+An Oocca would carry you down safely, one floor at a time.
+
+And there's a treasure chest around here somewhere. Worth a look.
+
+[D_MN07 7 y>1000]
+See that ball hanging up there?
+
+What do you think happens to the wind if you pull it down?
+---
+Latch on to the hanging ball and pull it.
+
+Then grab an Oocca and let the wind carry you up!
+
+[D_MN07 7]
+The wind in here comes and goes. Wait for it to die down before you jump!
+---
+Something's lurking under those tiles... I don't like the look of that.
+
+Can't that boomerang you picked up deal with it from a distance? Get it before you step over there!
+
+[D_MN07 8 !sw:54]
+These lizard guys aren't going to let us pass.
+---
+They're fighting awfully close to the edge... What if you knocked them right off?
+
+[D_MN07 8 !sw:55]
+One more of those lizards left! Knock it off the edge if you can.
+
+[D_MN07 8 !sw:13]
+The wind's blowing up from below... But something's blocking it.
+---
+Climb up the vines and look for a ball hanging somewhere.
+
+Latch on to it and pull. I bet that clears the way for the wind.
+
+[D_MN07 8]
+Feel that wind blowing upward? An Oocca could ride it!
+
+Carry one into the wind when it picks up, and let go near the wall. You should land on the floor above.
+
+[D_MN07B 51 !sw:32]
+Whatever's down there, that propeller won't let us anywhere near it.
+
+We need to stop it somehow.
+---
+See the ball hanging up there? Latch on to it.
+
+Then put on something heavy and let your weight do the work!
+
+[D_MN07B 51 !sw:70]
+That shield of his isn't just for show, you know. Watch what he does with it.
+
+He thinks he owns the sky up here. Prove him wrong, {PLAYER}!
+---
+When he raises it, latch on to it and yank! He'll come flying right to you.
+
+Then let him have it with your sword!
+
+[D_MN07B 51 !sw:25]
+Phew... He won't be bothering us again.
+
+Something that tough must have been guarding something good. Look around!
+---
+There's a spot near the treasure chest you can latch on to. Use it to get up there!
+
+[D_MN07B 51]
+Two of those claws! Latch on to one spot, then fire the other at the next before you let go.
+
+Think about all those spots in the big tower that were just out of reach...
+
+[D_MN07 11 !sw:26]
+Ugh, that plant is enormous! And it's right in our way...
+---
+Keep whacking its head until it breaks.
+
+Then what's left is wide open... What do you think would happen if you tossed a bomb in there?
+
+[D_MN07 11]
+Keep climbing! Look for spots you can latch on to.
+
+I bet there's treasure on some of these ledges, too.
+
+[D_MN07 12 !sw:84]
+Something feels creepy in here... Like there's a ghost watching us.
+---
+Normal eyes won't see it. Turn into a beast and use your senses!
+
+[D_MN07 12]
+See those plants floating around? You could latch on to them and hop across to the high places.
+
+[D_MN07 13]
+Those plants floating around... Could you latch on to them?
+
+Hop from one to the next to get across!
+---
+And if you see a rope stretched out, you can cross on it. Just don't look down, {PLAYER}!
+
+[D_MN07 14 !sw:116]
+These propellers aren't turning. There's no way across like this.
+
+If I had to guess, whatever starts them is back in that big tower.
+
+[D_MN07 14]
+The propellers are spinning! Latch on to the blades and ride them across.
+
+Keep an eye out for a spot to latch on to above the door at the end.
+
+[D_MN07 15 !sw:142]
+Two of them this time, {PLAYER}! You know how to handle these.
+
+Wait for them to hold up their shields, then latch on and pull them down!
+
+[D_MN07 15 !sw:146]
+These blades aren't spinning...
+
+They need a push from somewhere. Spotted a crystal anywhere?
+---
+Hit that crystal and see if the blades start turning.
+
+[D_MN07 15 !sw:147]
+Ride the spinning blades up higher.
+
+I wouldn't be surprised if there's another crystal up there.
+
+[D_MN07 15 loop]
+That big door up there... This has to be where the last piece is.
+
+Look for a spot above it you can latch on to. We'll need the big key to open it.
+---
+After this, the mirror's whole again, {PLAYER}...
+---
+I wonder what's waiting for us on the other side.
+
+[D_MN07 * has:BOSS_KEY]
+That key's too big for any door we've seen so far.
+
+The propellers outside lead somewhere we haven't been yet. Let's start there.
+
+[D_MN07 * sw:116]
+The propellers outside are turning now. Let's ride them across, {PLAYER}!
+
+[D_MN07 * sw:25]
+Two claws now... Remember the big tower? There were spots up high we couldn't reach before.
+
+Let's go back and climb.
+
+[D_MN07 * sw:6]
+The locked door's open. Let's see where it leads.
+
+[D_MN07 * sw:17]
+We've got a key. Now we need a locked door to use it on.
+
+Somewhere we haven't been yet, maybe?
+
+[D_MN07 * sw:24]
+That bird smashed the bridge we came across...
+
+There has to be another way around. Let's look.
+
+[D_MN07 0]
+The gate's open. Whatever Zant hid up here must be farther inside.
+
+And watch your footing out here, {PLAYER}. The wind up here doesn't play nice!
+
+[D_MN07 2]
+Everything up here seems to connect through this tower.
+
+Is there a door we haven't tried yet? The Oocca can get you up to ledges you can't reach on foot.
+
+[D_MN07 10]
+We've been through here already...
+
+But I wouldn't be surprised if there's still treasure tucked away up high. Keep your eyes open for spots to latch on to.
+
+[D_MN07A 50]
+That bird's way too big to fight up in the air...
+
+If you could grab on to some part of it, maybe you could drag it down.
+
+Don't let its size scare you. We've come too far to stop now!
+---
+Latch on to a pillar first, then aim your other claw at its tail.
+
+Something that big won't budge for you as you are, {PLAYER}. Put on something heavy, then hang on!
+---
+Once its armor's gone, keep an eye on its back. Something about it looks weak to me.
+
+Those plants floating around... You could hop across them and come at it from behind!
+
+[D_MN07 *]
+One last piece of the mirror, hidden somewhere up here...
+
+Let's go find it.

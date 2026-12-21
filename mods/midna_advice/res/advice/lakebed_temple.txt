@@ -1,0 +1,284 @@
+[D_MN01 0 !sw:40]
+The gate's shut tight. There has to be a way to open it...
+---
+See that handle hanging up there? Jump and grab it. Even a scrawny thing like you should be heavy enough to pull it down. Eee hee!
+
+[D_MN01 0 sw:40 loop]
+The gate's open. Before you go charging in, did you check those chests around here? Bombs come in handy, you know.
+---
+That Zora queen... Even dead, she couldn't rest until her son was safe.
+
+Hmph. Well, at least she paid us for our trouble. Without that armor, you'd be fish food by now!
+
+[D_MN01 1 !sw:84]
+You're not jumping that far. But those pointy rocks on the ceiling look ready to drop...
+
+If they fell into the water, they'd make a nice path, wouldn't they?
+---
+A plain arrow won't knock them loose. Can't you think of something with a little more bang? Stick a bomb on one!
+---
+Out of bombs already? Didn't you check that chest just outside?
+
+[D_MN01 1]
+Climb onto the rocks that fell, then look up for the next one to knock down.
+
+Keep going until you reach that door up high.
+
+[D_MN01 3 has:BOSS_KEY !sw:85 loop]
+The door for that key is at the very bottom of this hall, under all that water.
+
+Put on the Zora armor and make yourself heavy. Sink right down the middle!
+---
+The last Fused Shadow is through there...
+
+I did say maybe I'd tell you what they really are once we found them all, didn't I?
+
+...Maybe. Eee hee!
+
+[D_MN01 3 sw:9 !has:BOSS_KEY]
+The water's even higher now. Something must have changed all over this temple.
+
+Head down a level and go back out the lower door the water used before.
+---
+Past that door, ride the big turning platform to the far end. I bet the door there leads somewhere we haven't been.
+
+[D_MN01 3 has:HOOKSHOT sw:18 !sw:9]
+There it goes! The water's pouring down the stairs and out that door at the bottom.
+
+Well, what are you waiting for? Follow it! It's bound to be turning something on the other side.
+
+[D_MN01 3 has:HOOKSHOT !sw:18]
+That water from the tower is spilling into this hall, but it's not going anywhere.
+
+If the top of the stairs faced it, the water would run right down them...
+---
+The stairs swing around to whichever handle gets pulled. The one across from where the water comes in is too far to jump to.
+
+Good thing that slimy thing coughed up a claw for you. Latch on!
+---
+And while you've got that claw out, look up. That light hanging over the middle has something sitting on it.
+
+[D_MN01 3 sw:8 !has:HOOKSHOT]
+Water's flowing in from that tower now. This temple's waking up.
+
+But I've got a feeling what we're after is deeper down, past those turning platforms on that side.
+
+[D_MN01 3 sw:50 !sw:52]
+Remember that locked door up on the ledge? Now we've got a key for it.
+
+The stairs need to reach it. Pull a handle down here and see where they swing.
+---
+Still lost? The stairs turn to meet whichever handle you pull. Try the one across the hall from that locked door.
+
+[D_MN01 3 y>1200 !sw:50 !sw:87 !has:DUNGEON_EXIT !has:DUNGEON_BACK]
+What a huge room! Those stairs in the middle go all the way down.
+
+See the handles hanging from the ceiling? I bet those stairs turn if you hang from one.
+---
+There are doors down on the lower floor, too. Let's see where they go.
+---
+Hmm? Did one of those pots up on the ledges just wiggle?
+
+[D_MN01 3 y>1200 !sw:50]
+What a huge room! Those stairs in the middle go all the way down.
+
+See the handles hanging from the ceiling? I bet those stairs turn if you hang from one.
+---
+There are doors down on the lower floor, too. Let's see where they go.
+
+[D_MN01 3 !sw:50]
+Hang from one of those handles and the stairs swing around to it. Then you can climb up to a different ledge.
+---
+There's a chest down here, too. And a door on this floor that we haven't been through yet...
+
+[D_MN01 8 y>1000 !sw:36]
+Get rid of those two first. They won't let you look around in peace.
+---
+I've got a hunch there's something worth having past that door on the far side of this platform.
+
+[D_MN01 8 !sw:76]
+Look at the size of that pointy rock hanging up there... And right under it, that spout of water.
+
+Knock it down with a bomb on an arrow. Let's see what the water does with it!
+
+[D_MN01 8 !sw:50]
+The water's holding those rocks up! Climb on and see where they take you.
+---
+Another one hangs over the other spout. You saw how the first one worked. Drop it, ride it, and follow the path to that chest.
+
+[D_MN01 8 y<1000 sw:31 !sw:54]
+The water's up in here now, and that little bridge floated up with it.
+
+Cross it. There's a chest over there, and I bet it's guarded.
+---
+Stand on the switch and look behind the chest. There's somewhere to latch on to.
+
+[D_MN01 8 y<1000 sw:9 !sw:31 !sw:54]
+That ledge over there is out of reach... If the water in here were higher, maybe.
+
+The other tower's water comes into the big hall on the opposite side. If the stairs turned to catch that...
+
+[D_MN01 7 !sw:42]
+That rock hanging up there would make a fine step if it came down.
+
+Knock it loose, climb on, and go for the vines.
+---
+Up there, there's a handle. Hang from it and see what opens down below.
+
+[D_MN01 7 !sw:36]
+The way's open. Take care of whatever's on that middle platform, then check behind the door past it.
+---
+And that rock in the way farther on? Bomb it. There's a locked door behind it, so you'll want a key first.
+
+[D_MN01 7 sw:8 !has:HOOKSHOT]
+The water's turning that big wheel, and the platforms are spinning with it!
+
+Drop down to them and ride one around to a door.
+
+[D_MN01 10 !sw:49]
+Bone dry... This tower looks like it was built for water to run through it.
+
+Climb all the way to the top. There's got to be a way to get it flowing.
+---
+Up top, climb the ladder. There's a handle up there. Hang from it!
+
+[D_MN01 10 sw:49 !sw:8]
+It's flowing! Ride the water down.
+
+On the platform in the middle, there's another handle. Pull it, and the water should go even farther.
+
+[D_MN01 10 sw:8]
+Not bad. The water's running out of this tower into the rest of the temple. Let's go see what it's moved!
+
+[D_MN01 9 !sw:35]
+There's a chest close by. Grab what's in it, then find the locked door.
+
+[D_MN01 9 !sw:4]
+Under the water, there's a way through. Put on the Zora armor and make yourself heavy so you can walk the bottom.
+---
+If a rock's in your way down there, bomb it. The bombs you found in this temple work underwater.
+---
+Something big is waiting at the end of this. I can feel it.
+
+[D_MN01 12 !sw:9]
+Water's flowing through here now. That door up high... Can you get there?
+---
+Latch on to that target, then to the vines. Keep climbing until you reach the door.
+
+[D_MN01 12 !has:BOSS_KEY]
+That big platform's turning now. Hop over, then latch on to it and ride it around.
+
+The door at the far end is the one we're after, I bet.
+
+[D_MN01 11 !sw:9 !sw:66]
+Another one of those rocks over a water spout. Bring it down and ride it up.
+---
+That fence won't let us by. Is there a handle up there you could latch on to?
+
+[D_MN01 11 sw:9 !sw:65]
+The wheels are turning on this side too. Ride the platforms across.
+---
+To get back to the big hall, there's another fence. Look up for a handle and latch on.
+
+[D_MN01 13 !sw:48]
+Another dry tower. You know what to do...
+
+You DO know what to do, right?
+---
+Those things floating in bubbles... Yank them out with that claw before you hit them.
+---
+At the top, climb up and hang from the handle.
+
+[D_MN01 13 !sw:108]
+The water's on its way! Before you ride it down, isn't there something up here you could latch on to?
+
+[D_MN01 13 !sw:9]
+Ride the water down to the middle, then pull the other handle. Let's send it to the rest of the temple!
+
+[D_MN01 13]
+That's done it. Latch on to the ceiling and cross the vines to the door.
+
+[D_MN01 5 !has:BOSS_KEY]
+See those brown rocks in the walls down there? Something's behind them.
+
+Make yourself heavy, stand in front of one, and give it a bomb.
+---
+There's another one past the first. Once you're through, swim up at the far end and look for a way out.
+
+[D_MN01 6 !sw:109]
+That chest is under a net. And that handle up on the ceiling must hold it open.
+---
+The handle only stays down while something's hanging on it... like you.
+
+Latch on, then lower yourself down on the claw's chain to reach the chest.
+
+[D_MN01 * flag:M_045]
+We're done down here. Let's get out of this soggy place!
+
+[D_MN01 * has:BOSS_KEY]
+That key's for the big door at the very bottom of the main hall. Let's go back there.
+
+[D_MN01 * sw:9]
+Both towers are pouring water into this place now. Things are moving that weren't before.
+
+Go back to the main hall and out the lower door, where the water went the first time. We haven't been past the end of that wing.
+
+[D_MN01 * has:HOOKSHOT sw:18]
+Follow the water! Through the lower door of the main hall and up through that wing.
+
+There's another tower on that side, I bet. Get its water flowing too.
+
+[D_MN01 * has:HOOKSHOT]
+Back to the main hall. The water from that first tower needs to get down those stairs.
+
+Turn them with that claw of yours.
+
+[D_MN01 * sw:8]
+The water's turning the wheels and platforms in that wing now.
+
+Ride them down and keep going deeper. Something's lurking at the bottom of it all.
+
+[D_MN01 * sw:52]
+That door led somewhere new. There's a tower farther in, and it ought to have water running through it.
+
+Find a way up to the top of it.
+
+[D_MN01 * sw:50]
+We've got a key! There was a locked door up on a ledge in the main hall.
+
+Turn the stairs so they reach it.
+
+[D_MN01 *]
+All these channels, and hardly a drop of water in them... Let's start with that big room in the middle.
+
+[D_MN01B 51 !sw:4]
+Ugh... Something's up on the ceiling. Watch for its shadow and get out of the way!
+---
+When it lands, slash its tongue. Before it climbs back up, throw a bomb into that big mouth!
+---
+If it gets away, clear out the little ones first. Then try again.
+
+And don't expect any help from me. I'm not going near that thing!
+
+[D_MN01B 51 !has:HOOKSHOT]
+Yuck... Now there's a chest sitting in its slime.
+
+Well? It's not going to open itself. And I'm not touching it!
+
+[D_MN01B 51 !sw:64]
+Can we leave now? See that handle up over the door? Latch on to it with your new toy!
+
+[D_MN01B 51]
+That claw of yours should get us places we couldn't reach before. Back to the main hall!
+
+[D_MN01A 50 flag:M_045]
+That's that. Let's get out of here before something else crawls out of that sand.
+
+[D_MN01A 50]
+It's somewhere at the bottom. Make yourself heavy and sink!
+---
+One of those tentacles has an eye on it. Latch on to the eye and drag it in, then let it have it!
+---
+Now it's out of the sand, swim up behind its head. There's another eye there. Latch on and strike!
+---
+If it opens wide to swallow you, make yourself heavy and drop out of the way!

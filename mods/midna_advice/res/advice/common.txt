@@ -1,0 +1,33 @@
+[* * swarmed !wolf has:SPINNER]
+Not these again! Ugh, I can feel them crawling everywhere!
+---
+You know what to do! Let me make you a beast, then use your senses, [X]!
+
+[* * swarmed wolf !senses has:SPINNER]
+These things again?! Get them OFF!
+---
+Senses, [X]! Same as in that desert prison!
+
+[* * swarmed wolf senses has:SPINNER loop]
+THEM again! Spin, snap, anything! Just get them off us!
+---
+...I'm still not admitting I screamed last time.
+
+[* * swarmed !wolf]
+Eek! Something's crawling all over us! Get it off, get it OFF!
+
+I can feel little feet everywhere, but I can't see a thing!
+---
+Your human eyes are useless against these! Let me turn you into a beast, then use your senses with [X]!
+
+[* * swarmed wolf !senses]
+Eek! Eek! They're all over us! What ARE these things?!
+---
+Use your senses, [X]! Whatever they are, I bet they're the kind of thing only a beast can see!
+
+[* * swarmed wolf senses loop]
+RATS! Dead ones! They're all over us!
+
+Spin around and snap at them! Shake them off before they drag us down!
+---
+...And for the record, I did NOT scream.

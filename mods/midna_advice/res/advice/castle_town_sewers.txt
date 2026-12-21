@@ -1,0 +1,130 @@
+[R_SP107 0 sw:1]
+The door's open. Or have you grown attached to this place?
+
+Out! Eee hee!
+
+[R_SP107 0]
+See that chain dangling from the ceiling?
+
+Chains like that are always hooked up to something...
+---
+Lock on to the chain with [L], then jump at it with [A].
+
+Hang on with those teeth. Your weight will do the rest.
+---
+Ugh! Am I supposed to explain everything?
+
+Lock on with [L], jump with [A]. Even a dog could manage that. Eee hee!
+
+[R_SP107 1 sw:8]
+Why did you come back down here? The way out is up!
+
+[R_SP107 1 sw:11]
+That's it, the door! Through there and we're out of this hole.
+
+[R_SP107 1 y>1000]
+We're almost out! Look up, there's a door way up there.
+
+We just need something to stand on...
+---
+Get up on that block by the wall. Then look for me.
+
+I'll float where you need to jump. [L] to lock on to me, [A] to jump. Keep going, don't stop between jumps!
+---
+And those flapping pests up there? Bite them before they knock you down.
+---
+What, again? Block. Me. Jump. Jump. Jump.
+
+Is that really so hard for a big, strong wolf?
+
+[R_SP107 1 sw:9 loop]
+Up, up, up. That's the only way out of here.
+
+Every time I float out over a gap, that's your cue: lock on with [L] and jump with [A]!
+---
+See that rope? Walk across it. Slowly!
+
+If you fall, it's a long climb back up. And I'm not carrying you.
+---
+You're the one with four legs. Use them!
+---
+All those soldiers' spirits down there...
+
+Somebody must have thought this place was worth guarding. I wonder who? Eee hee!
+
+[R_SP107 1 sw:6]
+Those stairs go up. Up is out. What more do you need?
+---
+Climb the stairs as high as they go. When there's nowhere left to walk, look for me.
+
+I'll be floating where you have to jump. [L] on me, then [A].
+---
+Fell, did you? Then climb back up.
+
+The jump isn't going anywhere, and neither am I. Unfortunately for you. Eee hee!
+
+[R_SP107 1 sw:128 loop]
+Now we're getting somewhere. Swim!
+
+The water goes places you couldn't reach before.
+---
+Follow the water past that gate you just opened. Keep going until something gets in our way.
+
+And use your senses at the crossroads. The spirits down here might know something.
+---
+Ugh, I'm getting soaked back here...
+
+And don't you DARE shake yourself dry while I'm still on your back!
+
+[R_SP107 1]
+The water's too low to swim anywhere useful. Somewhere in this stinking maze, there has to be a way to change that.
+
+Well? Go look!
+---
+More of those dangling chains, up on the ledges...
+
+One of them must do something to the water. The one beside that barred gate in the water, I bet.
+---
+Find the ledge next to the barred gate and climb up. Then lock on to the chain with [L] and jump at it with [A].
+
+Let's see what happens to the water.
+---
+Whine all you like. I'm not pulling it for you.
+
+Ledge. Chain. Pull. Now!
+
+[R_SP107 2 sw:12]
+The tower's right there! Run!
+
+Don't stop to play with those birds. Just get inside.
+
+[R_SP107 2]
+That tall tower, remember? That's where we're going.
+
+And keep an eye on the sky. Those big black birds don't look friendly.
+---
+Can't get across? Climb up on something and jump.
+
+When I float out over a gap, that's your jump: [L], then [A]. Maybe more than once.
+---
+If those birds come at you on a narrow ledge, bite them before they knock you off the roof.
+
+It's a long way down. Eee hee!
+---
+We're out of that stinking sewer, and you STILL need your paw held?
+
+Tower. Go.
+
+[R_SP107 3 flag:M_012]
+You heard her. Before that guard shows up!
+
+Back out the door and down the stairs. Hurry!
+
+[R_SP107 3 loop]
+Up the stairs, all the way to the top.
+
+Someone very interesting is waiting for us...
+---
+Mind your manners in there.
+
+You're MY steed now, so you'd better make me look good. Eee hee!

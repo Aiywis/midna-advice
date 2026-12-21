@@ -1,0 +1,270 @@
+[D_MN06 0 sw:5 !sw:6]
+Here we are, {PLAYER}, back where we started. And look, that statue at the far end is still standing all alone...
+
+Bring ours over and give it some company!
+---
+Walk it onto that empty spot beside the lone one. They were meant to stand together.
+
+[D_MN06 0 sw:60 !sw:27]
+Lighting those torches made a chest appear! Looks like this place likes a little warmth.
+
+Grab what's inside, then find the locked door. If I remember right, it's up above where we came in.
+
+[D_MN06 0 !sw:27]
+This hall's bigger than it looks. The way farther in has to be somewhere up high.
+
+See that switch on the floor? Something pops up when it's pressed, but it won't stay down on its own.
+---
+A pot is heavy enough to hold that switch down. Then you can climb up that step.
+---
+There's a locked door up above the entrance. We need a key...
+
+And didn't you notice a pair of torches nobody bothered to light? Your lantern can fix that.
+
+[D_MN06 1 sw:4 !sw:5]
+The statue's made it this far. Next stop: the floor below.
+
+The empty spot for it is down on the lower floor, near the door back to the entrance hall.
+---
+Gates in the way? Stand where the statue can copy you and swing your sword [B]. It swings too, and those gates won't stand a chance.
+
+[D_MN06 1 y>1800 !sw:26 !sw:62]
+That statue over there... I swear it just moved.
+
+If it comes to life, don't bother with its front, {PLAYER}. Get behind it!
+---
+It always goes back to where it started. When it turns around, that's your chance to hit its back.
+
+[D_MN06 1 y>1800 !sw:26]
+That gate won't budge. And there are two switches in front of it...
+
+I bet it wants weight on both at the same time.
+---
+Pots work. So do those little statues. You can lift them, you know.
+
+[D_MN06 1 !sw:26]
+These gates don't make sense... Every time one opens, another one shuts.
+
+They all answer to that switch on the floor.
+---
+Put a pot on the switch and see which gates open. Then take it off and see which ones open instead.
+---
+Can't reach the pot once you're on the other side? Break it from where you are. An arrow should do it.
+
+[D_MN06 2 sw:3 !sw:4 y<3500 !sw:218]
+That barrier is crackling with power. I don't think it's going away while there are still creepy-crawlies around.
+
+Clean out every last spider on this floor. The statue can stomp a few for you!
+
+[D_MN06 2 sw:3 !sw:4 y<3500]
+The empty spot for the statue is right past that gate.
+
+Let the statue do the smashing. You swing, it swings!
+
+[D_MN06 2 sw:3 !sw:4]
+The statue has to get all the way down to the ground floor of this hall. It can't exactly jump...
+
+That platform in the middle moves when you push the handle around.
+---
+Get the platform up to the statue, call the statue onto it with that rod, then push the handle the other way.
+
+Keep turning until you've reached the bottom.
+---
+Down there, an electric barrier and a gate stand in its way. Clear out the spiders, then have the statue smash the gate.
+
+[D_MN06 2 sw:14 !sw:28 !sw:26]
+We've got a key now!
+
+There's a locked door straight across the hall from the room we just left, at the same height.
+
+[D_MN06 2 y<3500 !sw:26]
+That statue with the glowing eye is watching us...
+
+A good shot right in the eye should shut it down for a little while.
+---
+We need to get higher. That groove running along the wall looks just right for your little spinner.
+
+[D_MN06 2 !sw:14 !sw:26]
+There's a door up above us, and two switches in front of it...
+
+It looks like they both need to stay pressed for that slab between them to rise.
+---
+Those little statues are perfect for the job. Ride that platform in the middle with one, and push the handle around to move it.
+---
+Put a statue on one switch. Then carry another one over, stand on the slab, and drop it on the second switch. Up you go!
+
+[D_MN06 3 !sw:14]
+The door slammed shut behind us, {PLAYER}! And those two statues look ready to move...
+
+You know how these work: get behind them and hit their backs.
+
+[D_MN06 3 !sw:26 !sw:28]
+The key's yours! Take it back out to the big hall. There was a locked door there.
+
+[D_MN06 3 sw:26]
+Those two switches up the stairs... and little statues stuck behind fences.
+
+With that rod, a fence won't stop them. Put one on each switch and see what turns up!
+
+[D_MN06 4 sw:2 !sw:3]
+The statue has to get down to the lower floor here. Those sliding walls are going to be a problem...
+---
+Walk it up to a wall, then hit the crystal switch with an arrow. When the walls shift, keep it moving.
+
+Those staring statues? Our statue can smash them for you.
+---
+Its spot is on the lower floor, not far from the door to the big hall.
+
+And that switch by the electric barrier upstairs... the statue would make a fine paperweight. I bet something good's behind it.
+
+[D_MN06 4 y>4800 !sw:26]
+Another crystal switch up here, and more walls...
+
+Hit it, then find a spot where you can see it again from the other side.
+---
+Through the gaps, through the holes... There's always an angle. Keep shooting it until a path opens up.
+
+[D_MN06 4 !sw:26]
+These walls slide back and forth... That crystal switch must be what moves them.
+---
+Hit it, walk through what opened, then hit it again from where you are. You might need to aim through a gap in the wall.
+---
+Those statues with the eyes? An arrow in the eye shuts them down for a moment. Use that moment!
+
+[D_MN06 5 sw:1 !sw:2]
+The statue's spot is on the floor below. Those big hanging plates could be its way down.
+---
+The plates move with weight. Get the statue onto a plate with you, then load the other plate until it lines up where you need it.
+
+Those little statues can be thrown, you know.
+
+[D_MN06 5 !has:BOSS_KEY sw:2]
+There's still a door up high we haven't been through...
+
+Pile every little statue you can find onto one plate. The other plate should rise.
+---
+From up there, look for something to latch on to, and then for a groove your spinner can ride.
+
+[D_MN06 5 !sw:26]
+Those two big plates hang from the same beam. Weigh one down and the other one rises.
+---
+Stand on one plate and see where it takes you. That little statue on the other plate can be lifted.
+---
+Now throw the little statue onto the other plate. Your side goes up, and so do you, {PLAYER}!
+
+[D_MN06 6 !has:BOSS_KEY]
+Four switches, and that gate only opens when all of them are held down.
+---
+Little statues can sit on some of them. The one up high, your rod can bring it down.
+---
+Still one short? Those critters wear heavy shells. Latch on and yank one off. A shell like that would hold a switch!
+
+[D_MN06 7 sw:0 !sw:1 !sw:38]
+There's a gate in the statue's way.
+
+Stand where it can copy you and swing your sword [B]. That gate won't last long.
+
+[D_MN06 7 sw:0 !sw:1]
+The statue needs to reach the empty spot at the far end, past the traps. It can't climb like you, so we'll need a plan.
+---
+Those white slabs move with the switches. Hold a switch down with a pot, put the statue on the slab, then break the pot from afar.
+---
+The electric barrier won't hurt it, it's made of stone! Walk it through and have it stand on the switch on the other side.
+
+And that staring statue near the end is sitting on something. Smash it!
+
+[D_MN06 7 !sw:26 sw:29]
+The door's unlocked, {PLAYER}. Whatever's guarding this temple's treasure is right through there.
+
+[D_MN06 7 !sw:26]
+Spikes, blades... Somebody really doesn't want visitors up here. That probably means there's a key worth taking.
+---
+That electric barrier has a switch near it. Weight on the switch, and I bet the barrier goes away.
+
+Carry a little statue over. Just watch the traps, {PLAYER}!
+---
+Past the barrier, two more statues guard a gate. You know how to deal with them by now. Then a locked door waits for that key.
+
+[D_MN06 8 !has:BOSS_KEY !sw:32]
+This door's going to need a bigger key than the ones we've found.
+
+There was a room upstairs with a gate guarded by four switches. Did we ever get past it?
+
+[D_MN06 8 !sw:32]
+The eye statues first: an arrow in the eye stops them for a moment.
+---
+That switch opens one gate and shuts the other... Tricky.
+---
+Put a little statue on the switch and go through the first gate. Then move the statue off the switch with your rod from there.
+
+[D_MN06B 51 !sw:15]
+These knight things are covered in armor! Keep hitting him, it'll come off piece by piece.
+
+Armor or no armor, he's no match for you, {PLAYER}!
+---
+Without the armor he's faster. Back off, let him swing, then hit back while he recovers.
+
+The pots around the room might have some hearts if you need them.
+---
+Those special sword moves you've learned are made for a fight like this. Get behind him if you can!
+
+[D_MN06B 51 !sw:26]
+He was guarding something. Check behind where he was standing.
+
+[D_MN06B 51 !sw:11]
+That rod's glowing... and so is that statue up above where the chest was.
+
+Swing the rod at it with [X] or [Y]. I bet it wakes up!
+---
+Once it's awake, it moves when you move. Lead it like it's your shadow.
+
+[D_MN06B 51 !sw:0 loop]
+Walk the statue onto that round spot by the door. I bet it sinks right through to the floor below.
+---
+A statue that follows orders without a word of complaint...
+
+Back home, not everyone was so loyal.
+
+[D_MN06A 50]
+That giant spider is crawling on the ceiling. Watch the floor too: a light down there means it's about to drop something.
+
+All legs and one big eye... Aim true, and it's finished, {PLAYER}!
+---
+When it stops and its eye opens, put an arrow in that eye. It'll fall!
+---
+Then, quick, wake the nearest statue in the corner with your rod and bring it down on the spider!
+
+[D_MN06 * flag:F_0267 loop]
+We've got the mirror shard. We're finished with this temple.
+
+Let's head back the way we came, {PLAYER}. Just one more piece, and then I can go home.
+---
+Hm? What's that look for?
+
+[D_MN06 * sw:6]
+The two statues are together again, and the gate past them is open.
+
+Whatever's hiding at the bottom of this temple, let's go meet it, {PLAYER}.
+
+[D_MN06 * sw:11]
+The statue still has a long way down. It's waiting wherever we left it, so go back and bring it along.
+---
+Every time it stands on one of those empty round spots, it sinks to the floor below. Find the next spot and keep going.
+---
+It's headed all the way down to the entrance hall, to stand beside the one that's been waiting there alone.
+
+[D_MN06 * sw:26]
+That rod is supposed to bring statues to life...
+
+The big one was right above the chest in the knight's room. Go back and give it a try!
+
+[D_MN06 * loop]
+This temple just keeps going up. Whatever it's protecting must be near the top.
+---
+The Sacred Grove had statues standing in pairs, and so did the entrance here... except for one.
+
+Remember that, {PLAYER}. I've got a feeling it matters.
+---
+Out in the grove, this place was nothing but broken stone... and now here it stands, whole.
+
+Don't ask me how.
